@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About | Mandapat Jennelle Creatives</title>
+    
+    <style>
+        :root {
+            --primary-dark: #222;
+            --accent-color: #5a7d9a; /* Slate blue-grey */
+            --glass-bg: rgba(255, 255, 255, 0.75);
+        }
+
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; 
+            text-align: center;
+            margin: 0;
+            padding: 0;
+            min-height: 100vh;
+            color: #333;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+        }
+
+        body::before {
+            content: "";
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: url("logo.jpeg") no-repeat center center/cover; 
+            opacity: 0.4; 
+            z-index: -1; 
+        }
+
+        .site-header {
+            position: fixed;
+            top: 0;
+            width: 100%;
+            background: white;
+            color: #222;
+            font-size: 1.9rem;
+            font-weight: bold;
+            letter-spacing: 1px;
+            padding: 15px 0;
+            z-index: 1100;  
+            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+        }
+
+        .navbar {
+            background-color: rgba(90, 125, 154, 0.95); /* Slate blue-grey */
+            backdrop-filter: blur(8px);
+            padding: 20px 0;
+            position: fixed;
+            top: 70px;
+            left: 0;
+            width: 100%;
+            z-index: 1000;
+            display: flex;
+            justify-content: center;
+            box-shadow: 0 2px 15px rgba(0,0,0,0.2);
+        }
+
+        .navbar a {
+            color: white;
+            margin: 0 20px;
+            text-decoration: none;
+            font-size: 16px;
+            letter-spacing: 1px;
+            transition: all 0.3s ease;
+            padding-bottom: 4px;
+            border-bottom: 2px solid transparent;
+        }
+
+        .navbar a:hover, .navbar a.active {
+            color: #fff;
+            border-bottom: 2px solid white;
+        }
+
+        .card {
+            background: var(--glass-bg); 
+            backdrop-filter: blur(12px); 
+            -webkit-backdrop-filter: blur(12px);
+            width: 90%;
+            max-width: 600px; 
+            margin: 200px auto 60px;
+            padding: 50px 30px;
+            border-radius: 24px;
+            border: 1px solid rgba(255, 255, 255, 0.4); 
+            box-shadow: 0 20px 40px rgba(0,0,0,0.15);
+        }
+
+        .profile {
+            width: 250px;
+            height: 250px;
+            border-radius: 50%;
+            border: 4px solid white;
+            box-shadow: 0 8px 20px rgba(0,0,0,0.15);
+            margin-bottom: 20px;
+            object-fit: cover;
+            transition: transform 0.4s ease;
+        }
+
+        .card h1 {
+            font-size: 2.5rem;
+            margin: 0 0 15px 0;
+            color: var(--primary-dark);
+        }
+
+        .card p {
+            line-height: 1.8;
+            color: #444;
+            font-size: 1.1rem;
+            margin-bottom: 20px;
+            text-align: justify;
+        }
+
+        @media (max-width: 600px) {
+            .navbar a { margin: 0 10px; font-size: 14px; }
+            .card { padding: 40px 20px; margin-top: 220px; }
+            .profile { width: 130px; height: 130px; }
+        }
+    </style>
+</head>
+<body>
+
+    <header class="site-header">
+        Jennelle's Midterm Portfolio
+    </header>
+
+    <nav class="navbar">
+        <a href="Home.html">Home</a>
+        <a href="About.html" class="active">About</a>
+        <a href="Services.html">Services</a>
+        <a href="Contact.html">Contact</a>
+    </nav>
+
+    <main class="card">
+        <img src="jen pic.png" alt="Jennelle Mandapat Portrait" class="profile">
+
+        <h1>About Me</h1>
+
+        <p>
+            My name is Jennelle, and I am a student dedicated to mastering the art of Web Development. This midterm project reflects my journey in understanding how HTML provides the skeleton of a site while CSS provides the visual soul. In this section, I've applied a slate blue-grey accent to symbolize stability and clarity in design, ensuring everything fits on one page.
+        </p>
+
+    </main>
+
+</body>
+<footer>@ 2026 Developed by Jennelle | HUMCOM1 Midterm</footer>
+</html>
