@@ -9,7 +9,7 @@
     <style>
         :root {
             --primary-dark: #222;
-            --accent-color: #495057; /* Graphite / Dim Grey */
+            --accent-color: #495057;
             --glass-bg: rgba(255, 255, 255, 0.75);
         }
 
@@ -57,33 +57,43 @@
         }
 
         .navbar {
-            background-color: rgba(73, 80, 87, 0.95); /* Graphite grey */
+            background-color: rgba(73, 80, 87, 0.95);
             backdrop-filter: blur(8px);
-            padding: 20px 0;
+            padding: 0;
             position: fixed;
             top: 70px;
             left: 0;
             width: 100%;
+            height: 60px;
             z-index: 1000;
             display: flex;
             justify-content: center;
+            align-items: stretch;
             box-shadow: 0 2px 15px rgba(0,0,0,0.2);
         }
 
         .navbar a {
             color: white;
-            margin: 0 20px;
+            margin: 0 5px;
             text-decoration: none;
             font-size: 16px;
             letter-spacing: 1px;
             transition: all 0.3s ease;
-            padding-bottom: 4px;
-            border-bottom: 2px solid transparent;
+
+            display: flex;
+            align-items: center;
+            justify-content: center;
+
+            padding: 0 20px;
         }
 
-        .navbar a:hover, .navbar a.active {
-            color: #fff;
-            border-bottom: 2px solid white;
+        .navbar a:hover {
+            background-color: rgba(255, 255, 255, 0.2);
+        }
+
+        .navbar a.active {
+            color: #222;
+            background-color: rgba(255, 255, 255, 0.6);
         }
 
         .card {
